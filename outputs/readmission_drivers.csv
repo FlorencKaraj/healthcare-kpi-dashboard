@@ -1,0 +1,13 @@
+department,age_segment,admissions,readmission_rate_pct,avg_length_of_stay_days
+Geriatrics,75+,43,23.26,12.47
+Neurology,75+,44,20.45,9.23
+Internal Medicine,75+,78,17.95,8.83
+Orthopedics,75+,39,17.95,6.69
+Geriatrics,Under 75,149,16.78,11.08
+Neurology,Under 75,117,15.38,8.73
+Cardiology,75+,57,14.04,7.74
+Internal Medicine,Under 75,214,13.08,7.72
+Cardiology,Under 75,156,12.82,6.08
+General Surgery,75+,39,10.26,6.82
+General Surgery,Under 75,115,6.09,5.71
+Orthopedics,Under 75,149,5.37,5.17

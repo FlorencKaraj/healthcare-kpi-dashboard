@@ -1,0 +1,5 @@
+age_group,admissions,avg_length_of_stay_days,avg_treatment_cost_eur,readmission_rate_pct
+18-39,88,7.6,7368.19,11.36
+40-59,414,7.43,7225.77,10.39
+60-74,398,7.42,7057.95,13.32
+75+,300,8.66,7797.7,17.33
