@@ -66,4 +66,4 @@ This regenerates the dataset, runs the SQL queries in SQLite, saves the outputs 
 ## Author
 
 **Florenc Karaj** — Junior Data Analyst | Healthcare Analytics | Berlin
-[GitHub](https://github.com/FlorencKaraj) · [LinkedIn](https://www.linkedin.com/in/florenc-karaj-01ab913b9)
+[GitHub](https://github.com/FlorencKaraj) · [LinkedIn](https://www.linkedin.com/in/florenc-karaj)
